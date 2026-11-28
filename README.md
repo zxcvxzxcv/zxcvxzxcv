@@ -11,11 +11,6 @@
   <img src="https://komarev.com/ghpvc/?username=zxcvxzxcv&style=flat-square&color=blueviolet&label=Visitors" />
 </p>
 
-<!-- 트로피 -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zxcvxzxcv&theme=onedark&no-frame=true&margin-w=10&row=1" />
-</p>
-
 <!-- 통계 카드 + 많이 쓴 언어 -->
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=zxcvxzxcv&show_icons=true&theme=tokyonight&hide_border=true" />
