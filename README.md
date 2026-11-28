@@ -22,8 +22,6 @@
   <img src="https://streak-stats.demolab.com?user=zxcvxzxcv&theme=tokyonight&hide_border=true" />
 </p>
 
-<!-- 잔디 활동 그래프 -->
-![](./profile-3d-contrib/profile-night-rainbow.svg)
 
 <!-- 하단 배너 -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
