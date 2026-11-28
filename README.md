@@ -23,9 +23,7 @@
 </p>
 
 <!-- 잔디 활동 그래프 -->
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zxcvxzxcv&theme=tokyo-night&hide_border=true&area=true" />
-</p>
+![](./profile-3d-contrib/profile-night-rainbow.svg)
 
 <!-- 하단 배너 -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
