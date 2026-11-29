@@ -8,12 +8,8 @@
 
 <!-- 연락처 + 방문자 수 (같은 스타일로 한 줄) -->
 <p align="center">
-  <a href="mailto:sjchoi0318@gmail.com">
-    <img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/366771175973453824">
-    <img src="https://img.shields.io/badge/Discord-21262d?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
+  <a href="mailto:sjchoi0318@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://discord.com/users/366771175973453824"><img src="https://img.shields.io/badge/Discord-21262d?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=zxcvxzxcv&style=for-the-badge&color=21262d&label=Visitors" />
 </p>
 
