@@ -1,5 +1,5 @@
 <!-- 상단 물결 장식 (하단 배너와 대칭) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3a3f47&height=120&section=header&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3a3f47&height=160&section=header&text=KUNAI&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn" width="100%"/>
 
 <!-- 상단 배너: 직접 올린 사진 -->
 <p align="center">
