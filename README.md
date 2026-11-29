@@ -1,5 +1,7 @@
-<!-- 상단 배너: 흑백 그라데이션 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3a3f47&height=200&section=header&text=kunai&fontSize=64&fontColor=e6edf3&fontAlignY=38&desc=Welcome%20to%20my%20GitHub&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<!-- 상단 배너: 직접 올린 사진 -->
+<p align="center">
+  <img src="./images/banner.webp" width="100%" />
+</p>
 
 <!-- 타이핑 효과 -->
 <p align="center">
@@ -8,7 +10,7 @@
 
 <!-- 연락처 + 방문자 수 (같은 스타일로 한 줄) -->
 <p align="center">
-  <a href="mailto:sjchoi0318@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://discord.com/users/366771175973453824"><img src="https://img.shields.io/badge/Discord-21262d?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=zxcvxzxcv&style=for-the-badge&color=21262d&label=Visitors" />
 </p>
