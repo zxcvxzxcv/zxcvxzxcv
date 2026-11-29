@@ -1,7 +1,7 @@
-![Uploading banner.webp…]()
 <!-- 상단 배너: 직접 올린 사진 -->
 <p align="center">
-  <img src="./images/banner.webp" width="100%" />
+  <img src="<img width="1376" height="752" alt="banner" src="https://github.com/user-attachments/assets/2b5529ff-9783-4370-bf02-5eb29a950a45" />
+" width="100%" />
 </p>
 
 <!-- 타이핑 효과 -->
