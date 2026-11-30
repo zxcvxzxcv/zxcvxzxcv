@@ -22,8 +22,8 @@
 
 <!-- 통계 카드 + 많이 쓴 언어 (높이 통일) -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zxcvxzxcv&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=8b949e&ring_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxcvxzxcv&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" />
+  <img height="165" src="https://github-readme-stats-ten-nu-18.vercel.app/api?username=zxcvxzxcv&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=8b949e&ring_color=c9d1d9" />
+  <img height="165" src="https://github-readme-stats-ten-nu-18.vercel.app/api/top-langs/?username=zxcvxzxcv&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" />
 </p>
 
 <!-- 연속 커밋(잔디 스트릭) -->
