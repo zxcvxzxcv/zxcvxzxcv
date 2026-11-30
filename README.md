@@ -1,6 +1,6 @@
 <!-- 상단 물결 장식 (다크/라이트 자동 전환) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3a3f47&height=160&section=header&text=KUNAI&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C100:3a3f47&height=160&section=header&text=KUNAI&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn" />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:d0d7de&height=160&section=header&text=KUNAI&fontSize=56&fontColor=24292f&fontAlignY=42&animation=fadeIn" width="100%" alt="KUNAI" />
 </picture>
 
@@ -30,7 +30,7 @@
 <h3 align="center">🌱 Currently Learning</h3>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,linux&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Clinux&theme=dark" />
     <img src="https://skillicons.dev/icons?i=html,linux&theme=light" alt="HTML, Linux" />
   </picture>
 </p>
@@ -72,6 +72,6 @@
 
 <!-- 하단 물결 (다크/라이트 자동 전환) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3a3f47,100:0d1117&height=120&section=footer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3a3f47%2C100:0d1117&height=120&section=footer" />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d0d7de,100:ffffff&height=120&section=footer" width="100%" alt="footer" />
 </picture>
