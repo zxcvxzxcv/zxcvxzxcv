@@ -1,14 +1,10 @@
 <!-- 상단 물결 장식 (하단 배너와 대칭) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3a3f47&height=160&section=header&text=KUNAI&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn" width="100%"/>
 
-<!-- 상단 배너: 직접 올린 사진 (클릭하면 펼쳐짐) -->
-<details>
-  <summary align="center">🖼️ Click to see banner</summary>
-  <br/>
-  <p align="center">
-    <img src="https://github.com/user-attachments/assets/2b5529ff-9783-4370-bf02-5eb29a950a45" width="100%" alt="banner" />
-  </p>
-</details>
+<!-- 상단 배너: 직접 올린 사진 -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2b5529ff-9783-4370-bf02-5eb29a950a45" width="100%" alt="banner" />
+</p>
 
 <!-- 타이핑 효과 -->
 <p align="center">
@@ -17,17 +13,20 @@
 
 <!-- 연락처 + 방문자 수 (같은 스타일로 한 줄) -->
 <p align="center">
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:sjchoi0318@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://discord.com/users/366771175973453824"><img src="https://img.shields.io/badge/Discord-21262d?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=zxcvxzxcv&style=for-the-badge&color=21262d&label=Visitors" />
 </p>
 
 <br/>
 
-<!-- 기술 스택 -->
-<h3 align="center">🛠 Tech Stack</h3>
+<!-- 공부 중인 것 -->
+<h3 align="center">🌱 Currently Learning</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,py,cs,swift,docker,linux,git,vscode&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=html,linux&theme=dark" />
+</p>
+<p align="center">
+  🌐 HTML로 웹 기초 다지는 중 &nbsp;·&nbsp; 🐧 리눅스 공부 중
 </p>
 
 <br/>
