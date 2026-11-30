@@ -1,10 +1,14 @@
 <!-- 상단 물결 장식 (하단 배너와 대칭) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3a3f47&height=160&section=header&text=KUNAI&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn" width="100%"/>
 
-<!-- 상단 배너: 직접 올린 사진 -->
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/2b5529ff-9783-4370-bf02-5eb29a950a45" width="100%" alt="banner" />
-</p>
+<!-- 상단 배너: 직접 올린 사진 (클릭하면 펼쳐짐) -->
+<details>
+  <summary align="center">🖼️ Click to see banner</summary>
+  <br/>
+  <p align="center">
+    <img src="https://github.com/user-attachments/assets/2b5529ff-9783-4370-bf02-5eb29a950a45" width="100%" alt="banner" />
+  </p>
+</details>
 
 <!-- 타이핑 효과 -->
 <p align="center">
@@ -16,6 +20,22 @@
   <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://discord.com/users/366771175973453824"><img src="https://img.shields.io/badge/Discord-21262d?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=zxcvxzxcv&style=for-the-badge&color=21262d&label=Visitors" />
+</p>
+
+<br/>
+
+<!-- 기술 스택 -->
+<h3 align="center">🛠 Tech Stack</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,html,css,py,cs,swift,docker,linux,git,vscode&theme=dark&perline=10" />
+</p>
+
+<br/>
+
+<!-- 지금 듣는 곡 (Last.fm 기반, 직접 배포한 novatorem) -->
+<h3 align="center">🎧 Now Playing</h3>
+<p align="center">
+  <a href="https://www.last.fm/user/cr_kunai"><img src="https://novatorem-roan-five.vercel.app/api/orchestrator?background_type=blur_dark&border_color=30363d&show_status=true" alt="Now Playing" /></a>
 </p>
 
 <br/>
