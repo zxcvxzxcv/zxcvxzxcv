@@ -19,7 +19,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-mono.svg?color_snake=e6edf3&color_dots=161b22,30363d,484f58,6e7681,8b949e
+            dist/snake-mono.svg?color_snake=#e6edf3&color_dots=#161b22,#30363d,#484f58,#6e7681,#8b949e
             dist/snake-dark.svg?palette=github-dark
 
       # 생성된 SVG를 output 브랜치에 올림
