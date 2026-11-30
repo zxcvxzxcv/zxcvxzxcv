@@ -21,6 +21,7 @@ jobs:
           outputs: |
             dist/snake-mono.svg?color_snake=#e6edf3&color_dots=#161b22,#30363d,#484f58,#6e7681,#8b949e
             dist/snake-dark.svg?palette=github-dark
+            dist/snake-mono-light.svg?color_snake=#24292f&color_dots=#ebedf0,#d0d7de,#afb8c1,#8c959f,#6e7781
 
       # 생성된 SVG를 output 브랜치에 올림
       - name: Push to output branch
