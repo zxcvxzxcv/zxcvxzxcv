@@ -26,9 +26,9 @@
   <img height="165" src="https://github-readme-stats-ten-nu-18.vercel.app/api/top-langs/?username=zxcvxzxcv&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" />
 </p>
 
-<!-- 연속 커밋(잔디 스트릭) -->
+<!-- 잔디 뱀 애니메이션 (snake.yml 워크플로가 매일 생성) -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=zxcvxzxcv&hide_border=true&background=0d1117&stroke=30363d&ring=c9d1d9&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=c9d1d9&sideLabels=8b949e&dates=6e7681" />
+  <img src="https://raw.githubusercontent.com/zxcvxzxcv/zxcvxzxcv/output/snake-mono.svg" width="100%" alt="snake" />
 </p>
 
 <!-- 하단 배너 -->
