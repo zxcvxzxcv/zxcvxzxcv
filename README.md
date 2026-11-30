@@ -25,10 +25,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,linux&theme=dark" />
 </p>
-<p align="center">
-  🌐 HTML로 웹 기초 다지는 중 &nbsp;·&nbsp; 🐧 리눅스 공부 중
-</p>
-
 <br/>
 
 <!-- 지금 듣는 곡 (Last.fm 기반, 직접 배포한 novatorem) -->
