@@ -37,19 +37,6 @@
 
 <br/>
 
-<!-- 지금 듣는 곡 (Last.fm 기반, 다크/라이트 자동 전환) -->
-<h3 align="center">🎧 Now Playing</h3>
-<p align="center">
-  <a href="https://www.last.fm/user/cr_kunai">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://novatorem-roan-five.vercel.app/api/orchestrator?background_type=blur_dark&border_color=30363d&show_status=true" />
-      <img src="https://novatorem-roan-five.vercel.app/api/orchestrator?background_type=blur_light&border_color=d0d7de&show_status=true" alt="Now Playing" />
-    </picture>
-  </a>
-</p>
-
-<br/>
-
 <!-- 통계 카드 + 많이 쓴 언어 (다크/라이트 자동 전환, 높이 통일) -->
 <p align="center">
   <picture>
