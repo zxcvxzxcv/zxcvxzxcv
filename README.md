@@ -4,11 +4,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:d0d7de&height=160&section=header&text=KUNAI&fontSize=56&fontColor=24292f&fontAlignY=42&animation=fadeIn" width="100%" alt="KUNAI" />
 </picture>
 
-<!-- 상단 배너: 직접 올린 사진 -->
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/2b5529ff-9783-4370-bf02-5eb29a950a45" width="100%" alt="banner" />
-</p>
-
 <!-- 타이핑 효과 (다크/라이트 자동 전환) -->
 <p align="center">
   <picture>
